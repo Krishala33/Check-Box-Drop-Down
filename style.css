@@ -1,0 +1,52 @@
+
+.checkbox-dropdown{
+    position: relative;
+    width: 220px;
+    font-family: Arial;
+    margin-top: 15px;
+}
+
+
+.checkbox-dropdown .dropdown-btn {
+    width: 100%;
+    padding: 10px;
+    background: #d8ecff;        
+    border: 1px solid #7bb6e6; 
+    cursor: pointer;
+    text-align: left;
+    border-radius: 4px;
+    color: black;              
+    font-weight: bold;
+}
+
+.checkbox-dropdown .dropdown-content {
+    display: none;
+    position: absolute;
+    background: #f0f7ff;         
+    width: 100%;
+    border: 1px solid #7bb6e6;
+    border-radius: 4px;
+    margin-top: 5px;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    z-index: 10;
+}
+
+
+.checkbox-dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+.dropdown-content label {
+    display: flex;
+    align-items: center;
+    margin: 8px 0;
+    cursor: pointer;
+    color: black;        
+}
+
+
+.dropdown-content input {
+    margin-right: 8px;
+}
